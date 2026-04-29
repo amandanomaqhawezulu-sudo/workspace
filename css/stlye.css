@@ -1,0 +1,183 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+/* This is my header section */
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    position: absolute;
+    top: 4%;
+    padding: 10px;
+    
+}
+header div ul {
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+
+}
+header div ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    font-weight: 500;
+
+}
+/* This is end of the header section */
+
+/* This is my hero section */
+#hero{
+    height: 100vh;
+    width: 100%;
+    background-image: url("../images/appleComputer.jpg");
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+#hero h1{
+    font-size: 45px;
+}
+/* This is end of the hero section */
+body {
+    font-family: Arial;
+    background-color: #f2f2f2;
+    margin: 0;
+}
+
+
+/*  Card container */
+.features{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 50px;
+    justify-content: center;
+}
+.card{
+    padding: 20px;
+    flex: 1 1 240px;
+    width: 220px;
+    margin-top: 20px;
+    text-align: center;
+}
+
+
+/*  Image Section */
+.image-section {
+    width: 100%;
+    max-width: 500px;
+    margin: 40px auto 80px;
+    padding: 0 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.image-section img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    border-radius: 10px;
+}
+
+/*  Text Section */
+.text-section {
+    text-align: center;
+    margin: 30px 0;
+
+}
+
+.text-section button {
+    text-align: center;
+    padding: 4px;
+    background-color: orange;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+.text-section button:hover {
+    background-color: orange;
+    padding: 4px ;
+}
+
+/*  Heading */
+.section-title {
+    text-align: center;
+    margin-top: 50px;
+}
+.cards-section {
+    background-color: rgb(216, 212, 212);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+    justify-content: center;
+}
+/* Subscribe */
+.subscribe-section {
+     background-color: orange;
+    text-align: center;
+    padding: 20px;
+    border-radius: 0;
+}
+
+.subscribe-form input {
+    padding: 10px;
+    margin: 5px;
+    width: 200px;
+    border: none;
+    border-radius: 20px;
+}
+
+.subscribe-form button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+}
+
+/* Footer */
+.footer {
+    background: rgb(54, 53, 53);
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+.footer-links li { 
+    display: inline;
+    margin: 0 10px;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.footer-logo {
+    width: 50px;
+}
+
+.horizontal-line {
+    display: block;
+    width: 100%;
+    height: 2px;
+    background-color: white;
+    margin: 20px 0;
+}
+
+.footer-text {
+    margin-top: 20px;   
+    filter: blur(1px);
+}
